@@ -5837,7 +5837,7 @@ async def on_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
             if text:
                 await update.message.reply_text(
                     f"🔍 {get_lang(user_id, 'select_category').format(text)}",
-                    reply_markup=tpb_categories_keyboard(text),
+                    reply_markup=tpb_categories_keyboard(),
                     disable_web_page_preview=True,
                 )
             else:
@@ -5859,7 +5859,7 @@ async def on_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
             if text:
                 await update.message.reply_text(
                     f"🔍 {get_lang(user_id, 'select_category').format(text)}",
-                    reply_markup=rarbg_categories_keyboard(text),
+                    reply_markup=rarbg_categories_keyboard(),
                     disable_web_page_preview=True,
                 )
             else:
